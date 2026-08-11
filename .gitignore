@@ -1,0 +1,36 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno / credenciales
+.env
+.env.*
+
+# Datos y archivos de documentación/ejemplos
+docs/
+
+# Archivos de datos
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.parquet
+*.pq
+*.feather
+*.json
+*.jsonl
+*.xml
+*.avro
+*.orc
+*.sas7bdat
+*.dta
+*.sav
+
+# Excepciones: archivos de documentación que sí queremos versionar
+!README.md
+!README.txt
+!README.rst
+!README.html
